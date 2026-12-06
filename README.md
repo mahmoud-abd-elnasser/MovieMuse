@@ -1,4 +1,4 @@
-# MovieMuse
+# MovieMuse - https://movie-muse-16j9.vercel.app/
 
 MovieMuse is a responsive movie discovery interface built with React and Vite. It loads popular movies from The Movie Database (TMDB), supports debounced movie search, and tracks successful searches with Appwrite so that popular searches can be shown as trending movies.
 
